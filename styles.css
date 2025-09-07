@@ -1,0 +1,125 @@
+body {
+    text-align: center;
+    font-family: "Lexend", sans-serif;
+    background: linear-gradient(90deg, #efd5ff 0%, #515ada 100%);
+    color: #3f220f;
+}
+
+h1, h2, h3, h4, p {
+    text-shadow: 0 0 10px #C87EB3;
+}
+
+h1 {
+    font-size: 35px;
+    font-family: "Rubik Moonrocks", sans-serif;
+    color: #153243;
+}
+
+#bff-img {
+    width: 150px;
+    border-radius: 100px / 25px;
+    border: 6px solid #fca311;
+    border-top-color: #aa857c;
+    border-right-color: #24243a;
+    border-left-color: #24243a;
+    border-bottom-color: #aa857c;
+    margin-bottom: 10px;
+}
+
+#bday-age {
+    background: linear-gradient(#deab90, #edc4b3, #7f5539);
+    padding: 5px 20px;
+    border-radius: 0 50px 100px 200px;
+    margin: 5px 0 10px 0;
+}
+
+#bday-date {
+    margin: 0;
+    background: linear-gradient(#7f5539, #edc4b3, #deab90);
+    padding: 5px 20px;
+    border-radius: 50px 0px 200px 100px;
+}
+
+#header {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.gift-section {
+    margin-top: 50px;
+}
+
+.gift-title {
+    margin-bottom: 10px;
+}
+
+.gift-hint {
+    margin-top: 0;
+}
+
+#gift-img-cheers {
+    height: 200px;
+}
+
+.gift-img {
+    margin: 20px auto;
+    max-width: 400px;
+    height: 400px;
+    border: 4mm ridge #eeaa23;
+    border-radius: 10px;
+    background-image: url("https://png.pngtree.com/png-vector/20230808/ourmid/pngtree-free-gift-vector-png-image_6873518.png");
+    background-size: cover;
+}
+
+.gift-img:hover {
+    border: 0.5rem outset #eeaa23;
+}
+
+.coffee {
+    width: 50px;
+}
+
+#gift-img-happy:hover {
+    background-image: url("https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExanhzY3Vhb2twcWNrcWRzYnpyMXFtanlmNmwya3NxZXV4ajdsd2dxOSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/hPTZgtzfRIB5Nfb5rL/giphy.gif");
+}
+
+#gift-img-hot:hover {
+    background-image: url("https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExOTFya3U0OXRmejBjYWttNzdheGJ1ZTF1bzUwbzZsbXF4cmp2MDU2cSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/cnuGvE0TF1vKFm4dV2/giphy.gif");
+}
+
+#gift-img-genius:hover {
+    background-image: url("https://media3.giphy.com/media/v1.Y2lkPTc5MGI3NjExczRuaWFycnF3eTJtMDByYnk0ODR4OWpzNzEyanE5b3dlajgyMjN0YyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/UMxaKgi412STf1WlV4/giphy.gif");
+}
+
+#gift-img-badass:hover {
+    background-image: url("https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExdXY4c2VpZ2xmNzh5czNmazRyd3g3enB3NWs0NGZoOTNyNnh4MmFnZCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/uWRqdUscwcDQ0yXbSD/giphy.gif");
+    background-size: cover;
+    background-position: 50% 50%;
+}
+
+#gift-img-cheers:hover {
+    background-image: url("https://media1.giphy.com/media/v1.Y2lkPTc5MGI3NjExYXB3anJpOHM3NG1zbjd6ajVoMjgyeDJ2dWxmeGNpaW90MG1pN2t6ZSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9cw/d2ZdlwjK8WytKq40/giphy.gif");
+}
+
+#footer {
+    font-style: italic;
+    width: 400px;
+    margin: 40px auto 20px;
+}
+
+a {
+    color: white;
+}
+
+/* 
+Add the footer paragraph according to the design. 
+Configure the anchor tag to open the link in a new tab.
+Forgotten how to do it? Google it! 
+
+Link: 
+https://scrimba.com/learn/htmlandcss
+
+Text:
+Want to create your own Birthday GIFt site? Take this HTML & CSS course.
+*/
